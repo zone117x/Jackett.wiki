@@ -1,7 +1,1 @@
-Welcome to the Jackett wiki!
-
-[Jackett Windows System Service Guide](http://www.htpcguides.com/install-jackett-on-windows-for-custom-torrents-in-sonarr/)
-
-[Jackett Ubuntu 14.x Guide with init.d script](http://www.htpcguides.com/install-jackett-on-ubuntu-14-x-for-custom-torrents-in-sonarr/)
-
-[Jackett Configuration with Sonarr](http://www.htpcguides.com/add-custom-torrent-trackers-in-sonarr-using-jackett-guide/)
+# This wiki is deprecated, please go to https://github.com/Jackett/Jackett/wiki for the latest version
