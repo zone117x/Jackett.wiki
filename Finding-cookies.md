@@ -1,3 +1,5 @@
+# This wiki is deprecated, please go to https://github.com/Jackett/Jackett/wiki/Finding-cookies for the latest version
+
 Some sites cannot be logged into automatically and require you to login manually then give the cookies to Jackett to work.  This page describes how you do that.
 
 ## Chrome
