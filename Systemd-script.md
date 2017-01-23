@@ -1,18 +1,1 @@
-```
-[Unit]
-Description=Jackett Daemon
-After=network.target
-
-[Service]
-User=[user]
-Restart=always
-RestartSec=5
-Type=simple
-ExecStart=/usr/bin/mono --debug /opt/Jackett/JackettConsole.exe
-TimeoutStopSec=20
-
-[Install]
-WantedBy=multi-user.target
-```
-
-Discussion https://github.com/zone117x/Jackett/issues/36
+# This wiki is deprecated, please go to https://github.com/Jackett/Jackett/wiki/systemd-service for the latest version
