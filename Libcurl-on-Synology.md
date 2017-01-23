@@ -1,3 +1,1 @@
-Tutorial and discussion here: https://github.com/zone117x/Jackett/issues/66#issuecomment-121091847
-
-UPDATE: https://forums.sonarr.tv/t/jackett-additional-torrent-trackers-for-sonarr/5156/67?u=zone117x
+# This wiki is deprecated, please go to https://github.com/Jackett/Jackett/wiki/Libcurl-on-Synology for the latest version
